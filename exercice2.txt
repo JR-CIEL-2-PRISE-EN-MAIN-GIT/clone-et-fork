@@ -9,8 +9,8 @@ Liste des contributions :
 
 ---
 
-Nom : 
-Contribution : 
+Nom : hardy
+Contribution : fork permet la modification du repo de base (upstream)
 
 ---
 
