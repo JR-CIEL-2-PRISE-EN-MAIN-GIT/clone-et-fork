@@ -5,12 +5,13 @@ Ce fichier est utilisé pour l'exercice sur le FORK et les contributions.
 ## Instructions
 Ajoutez votre nom et une phrase décrivant ce que vous avez appris :
 
+Jenna Bettahar, j'ai appris la difference entre clone et fork.
 Liste des contributions :
 
 ---
 
-Nom : 
-Contribution : 
+Nom : Jenna
+Contribution : Mon nom
 
 ---
 
