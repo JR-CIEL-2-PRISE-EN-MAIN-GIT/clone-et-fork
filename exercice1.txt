@@ -3,7 +3,7 @@
 Ce fichier est utilisé pour l'exercice sur le CLONE.
 
 ## Instructions
-Ajoutez votre nom ci-dessous :
+Ajoutez votre nom ci-dessous :djibril
 
 Liste des participants :
 - 
